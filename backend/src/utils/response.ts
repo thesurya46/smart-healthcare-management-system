@@ -1,0 +1,4 @@
+import { Response } from 'express';
+
+export const success = (res: Response, statusCode: number, message: string, data?: unknown) =>
+  res.status(statusCode).json({ success: true, message, data });
